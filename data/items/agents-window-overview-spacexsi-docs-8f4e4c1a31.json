@@ -1,0 +1,17 @@
+{
+  "category": "ai_coding",
+  "collected_at": "2026-11-30T21:24:57.826637Z",
+  "engineering_impact": 95,
+  "evidence_quality": 90,
+  "id": "agents-window-overview-spacexsi-docs-8f4e4c1a31",
+  "maturity": "stable",
+  "published_at": null,
+  "source_id": "cursor_docs",
+  "summary": "The Agents Window is the Grok Build desktop app: run agents across repos and the cloud, then plan, build, fix, and review changes alongside an editor.",
+  "tags": [
+    "ai-coding",
+    "documentation"
+  ],
+  "title": "Agents Window overview | SpaceXSI Docs",
+  "url": "https://docs.grok.com/build"
+}

@@ -1,11 +1,11 @@
 {
   "category": "security",
-  "collected_at": "2026-11-29T16:55:53.922495Z",
+  "collected_at": "2026-11-30T21:24:57.826637Z",
   "engineering_impact": 90,
   "evidence_quality": 90,
   "id": "ai-risk-management-framework-nist-9639e5a5f9",
   "maturity": "stable",
-  "published_at": "2026-11-29T16:31:03Z",
+  "published_at": "2026-11-30T21:11:06Z",
   "source_id": "nist_ai_rmf",
   "summary": "Current snapshot of NIST AI Risk Management Framework.",
   "tags": [
