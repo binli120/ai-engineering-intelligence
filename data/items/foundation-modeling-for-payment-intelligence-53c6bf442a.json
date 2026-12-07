@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-07T21:51:49.152148Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "foundation-modeling-for-payment-intelligence-53c6bf442a",
+  "maturity": "unknown",
+  "published_at": "2026-12-07T05:00:00Z",
+  "source_id": "arxiv_cs_ai",
+  "summary": "arXiv:2612.06555v1 Announce Type: new Abstract: Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences. Building intelligent systems that can understand, reason over, and forecast within transaction-centric environments has become a central challenge in payment AI. Recently, Payment Transaction Foundation Models (PTFMs), driven by large-scale pretraining and diverse model architectures, have shown strong potential across payment and banking tasks such as fraud detection, user modeling, and transaction representation learning. Their emergence marks a shift from task-specific machine learning models toward more unified foundation models for payment intelligence. This paper provides a comprehensive review of PTFMs from a data-centric perspective. We first discuss major payment transaction data modalities, including textual, graph, tabular, and temporal sequence data. We then examine how different foundation model architectures and learning paradigms address the characteristics and challenges of these data-task settings. Finally, we discuss key challenges and future directions toward building unified, robust, and trustworthy PTFMs.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Foundation Modeling for Payment Intelligence",
+  "url": "https://arxiv.org/abs/2612.06555"
+}
