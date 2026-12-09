@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-09T23:26:10.524771Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "decomposing-where-ic3-gets-stuck-with-llm-agents-for-hardware-model-ch-a6e92b3b7c",
+  "maturity": "unknown",
+  "published_at": "2026-12-09T05:00:00Z",
+  "source_id": "arxiv_cs_se",
+  "summary": "arXiv:2612.11771v1 Announce Type: cross Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the search of IC3 so that it makes progress again. In our experiments, CLAD formally proves all 66 properties of two RISC-V processors that the IC3 engine of the state-of-the-art model checker rIC3 cannot prove within 5 hours. With proof reuse across properties, CLAD proves all 37 PicoRV32 properties with either GPT-6.1 Sol or DeepSeek-V4.1-Flash, taking 3.7 and 8.7 minutes per property on average, respectively.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+  "url": "https://arxiv.org/abs/2612.11771"
+}

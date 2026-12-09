@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-09T23:26:10.524771Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "does-an-agent-reason-in-language-lessons-from-adult-lesions-for-evalua-c977fe0513",
+  "maturity": "unknown",
+  "published_at": "2026-12-09T05:00:00Z",
+  "source_id": "arxiv_cs_ai",
+  "summary": "arXiv:2612.11743v1 Announce Type: cross Abstract: An agent's natural-language interface does not establish that natural language is the working medium of computation within its neural-network layers. Building on our lesion-theoretic and multilingual concept papers, we consider what adult aphasia patients demonstrated: specific mature cognitive capacities can survive severe linguistic impairment, particularly of grammar. Paediatric cases are outside our scope, leaving open whether language was necessary for acquiring those capacities. The adult cases do not establish a neural model's internal mechanism. We take no position on whether other research establishes that particular agents do not reason in language. Our argument is scoped to these adult cases and their implications: evaluation methodologies need not assume that reasoning within the model's layers takes place in natural language.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation",
+  "url": "https://arxiv.org/abs/2612.11743"
+}

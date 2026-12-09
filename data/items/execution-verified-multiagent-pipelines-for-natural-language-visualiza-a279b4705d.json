@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-09T23:26:10.524771Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "execution-verified-multiagent-pipelines-for-natural-language-visualiza-a279b4705d",
+  "maturity": "unknown",
+  "published_at": "2026-12-09T05:00:00Z",
+  "source_id": "arxiv_cs_se",
+  "summary": "arXiv:2612.13330v1 Announce Type: new Abstract: Natural language visualization (NL2Vis) systems increasingly answer a request by generating chart code, yet generated code does not always run, and code that runs can still draw the wrong chart. We present a multiagent NL2Vis framework that treats execution as a delivery contract: we return code only after it runs and produces a chart. The framework routes each request, infers its intent, grounds it in the data, plans and styles the chart, and generates code with an orchestrator and workers. Each worker's code passes a four-gate harness with typed repair, wrapped in a reliability loop that ends in a minimal verified scaffold. To evaluate the framework, we compare it with a stock minimal coding agent on the same model, inputs, sandbox, image blocking, and delivery check, with fixed, logged limits on executions, calls, time, and output length. On VisEval, the framework delivers its first executed program on 135/150 items against 14/150 for the baseline, with mean executions of 1.16 against 3.06, and legality is tied (82/150 against 81/150; McNemar p = 1.00). On an unpaired 54-file Vega corpus, it is non-shippable on 1/54 against 11/54, and on 0/54 with a second model; the reliability loop recovers 22 of 24 corpus runs that needed a later round. These gains do not come from the fallback: the scaffold shipped on 0/150 VisEval items and on one run in each corpus batch. Execution verification guarantees delivery, not correctness, which positions rendered-chart verification as the next stage.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Execution-Verified Multiagent Pipelines for Natural Language Visualization Code Generation",
+  "url": "https://arxiv.org/abs/2612.13330"
+}

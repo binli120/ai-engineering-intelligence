@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-09T23:26:10.524771Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "governance-without-authorship-answering-for-agent-built-systems-35becd26ee",
+  "maturity": "unknown",
+  "published_at": "2026-12-09T05:00:00Z",
+  "source_id": "arxiv_cs_se",
+  "summary": "arXiv:2612.11807v1 Announce Type: new Abstract: Delegating implementation comes with the burden of verification. In \"Cheap Code, Costly Judgment: A Case Study on Governable Agentic Software Engineering\" (arXiv:2607.01087), Davis et al. traced how an experienced engineer turned failures into controls that constrained later agent work. How does that process work when the developer also relies on agents to judge the code they produce? This independent conceptual replication follows a developer with no prior Swift or iOS experience who used coding agents to build Kabu, an iOS app. Using 171 session logs and a ledger of 628 defects and near-misses, the study traced selected failures to the controls they prompted and examined whether those controls caught a recurrence. In the research ledger, one entry's date disagreed with the session it cited. The check added after that failure caught another mismatch the following day, before commit. Four of the seven registered measures missed their expectations. Across the record, agents proposed rules, and the developer decided which to adopt. The developer could challenge their conclusions and govern which work went ahead while still relying on agents for much of the technical judgment behind those decisions. This suggests that a developer who cannot judge the code can still govern it by deciding and enforcing what must be checked, which this paper calls governance without authorship.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Governance Without Authorship: Answering for Agent-Built Systems",
+  "url": "https://arxiv.org/abs/2612.11807"
+}

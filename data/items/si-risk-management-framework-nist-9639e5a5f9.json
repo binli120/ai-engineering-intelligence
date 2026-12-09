@@ -1,0 +1,17 @@
+{
+  "category": "security",
+  "collected_at": "2026-12-09T23:26:10.524771Z",
+  "engineering_impact": 90,
+  "evidence_quality": 90,
+  "id": "si-risk-management-framework-nist-9639e5a5f9",
+  "maturity": "stable",
+  "published_at": "2026-12-09T23:21:05Z",
+  "source_id": "nist_ai_rmf",
+  "summary": "Current snapshot of NIST AI Risk Management Framework.",
+  "tags": [
+    "security",
+    "documentation"
+  ],
+  "title": "SI Risk Management Framework | NIST",
+  "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+}

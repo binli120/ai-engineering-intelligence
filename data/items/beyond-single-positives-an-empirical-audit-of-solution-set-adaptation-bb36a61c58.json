@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-09T23:26:10.524771Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "beyond-single-positives-an-empirical-audit-of-solution-set-adaptation-bb36a61c58",
+  "maturity": "unknown",
+  "published_at": "2026-12-09T05:00:00Z",
+  "source_id": "arxiv_cs_se",
+  "summary": "arXiv:2612.12460v1 Announce Type: new Abstract: Competitive-programming problems offer multiple accepted solutions and rejected submissions for each task. We audit whether this solution-set supervision improves code retrieval beyond single-positive adaptation and frozen pretrained encoders. We evaluate MPR-Hybrid, which trains language-specific LoRA adapters using a Multi-Positive Pooled Contrastive loss and negatives selected through submission verdicts and embedding similarity. Across six backbones trained on CodeContests, we compare MPR-Hybrid with a single-positive InfoNCE baseline on held-out CodeContests, zero-shot CodeSearchNet transfer, BM25-selected candidate pools, and CodeXGLUE AdvTest. Frozen encoders provide references on CodeContests and CodeSearchNet. Results vary across backbones and protocols. No MPR-Hybrid gain on held-out CodeContests satisfies our confirmation rule requiring positive confidence intervals for both retrieval metrics. On CodeSearchNet Java, MPR-Hybrid outperforms the single-positive baseline on three of six backbones, but none improves over its frozen encoder. Every Python protocol showing confirmed gains contains verbatim query text in candidate documentation. Removing documentation and comments from CodeSearchNet Python candidates eliminates or reverses several gains, leaving two confirmed improvements over the single-positive baseline. The findings show that apparent benefits can reflect baseline degradation or documentation dependence, although some relative gains persist. As the systems differ in loss, candidate sampling, and LoRA placement, the audit does not isolate individual component effects.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Beyond single positives: An empirical audit of solution-set adaptation for code retrieval",
+  "url": "https://arxiv.org/abs/2612.12460"
+}
