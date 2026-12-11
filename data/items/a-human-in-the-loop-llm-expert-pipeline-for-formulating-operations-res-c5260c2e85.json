@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-11T01:32:07.211999Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "a-human-in-the-loop-llm-expert-pipeline-for-formulating-operations-res-c5260c2e85",
+  "maturity": "unknown",
+  "published_at": "2026-12-10T05:00:00Z",
+  "source_id": "arxiv_cs_se",
+  "summary": "arXiv:2612.14832v1 Announce Type: cross Abstract: Large Language Models (LLMs) can now automate part of the formulation of Operations Research problems, but a structural limitation remains: a plausible, executable output does not guarantee that the mathematical model represents the original problem. We design and evaluate a hybrid LLM-expert pipeline that treats human time as a quantity to be minimized at a given level of accuracy, rather than as an implicit variable. The framework organizes the process into five stages (text enrichment, modeling and review, code generation with self-repair, independent programmatic validation, and learning through dual memory) and governs the transfer of control to the expert through explicit handoff rules derived from error taxonomies in the literature. Accuracy, human time, efficiency, stage-specific handoff rate and correction cost make the trade-off measurable. The evaluation uses twenty original IP and MILP problems with certified optimum, spanning ten domains and two difficulty levels, and compares the expert alone, three autonomous LLMs from different capability and cost tiers, and the three corresponding hybrid pipelines; a paired ablation isolates the effect of reusing accumulated corrections, and a real planning case addresses transferability. The contribution is an explicit allocation of tasks between model and expert: automation handles the repetitive and verifiable part of formulation, while the expert addresses the points where domain judgment is decisive.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "A Human in the Loop LLM Expert Pipeline for Formulating Operations Research Problems",
+  "url": "https://arxiv.org/abs/2612.14832"
+}

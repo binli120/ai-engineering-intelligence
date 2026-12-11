@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-11T01:32:07.211999Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "generative-ai-adoption-in-software-engineering-practice-an-internation-fdbe4e0f84",
+  "maturity": "unknown",
+  "published_at": "2026-12-10T05:00:00Z",
+  "source_id": "arxiv_cs_se",
+  "summary": "arXiv:2512.23327v4 Announce Type: replace Abstract: Generative Artificial Intelligence (GenAI) is increasingly being adopted in software engineering (SE), yet evidence on its practical use, benefits, challenges, and broader implications remains limited. This study examines the current state of GenAI adoption in SE, focusing on adoption patterns, perceived benefits and challenges, organizational institutionalization, and anticipated long-term impacts. We conducted a questionnaire-based survey of 204 SE practitioners from 38 countries. The survey combined closed-ended and open-ended questions, with qualitative responses analyzed through systematic coding. The results show widespread adoption of GenAI tools and their integration into daily SE activities, particularly implementation, verification and validation, personal assistance, and maintenance tasks. Practitioners report benefits including reduced development cycle time, improved software quality, enhanced support for knowledge work, and increased productivity. However, these assessments reflect practitioner perceptions rather than objectively measured outcomes. Key challenges include inaccurate outputs, prompt engineering difficulties, validation effort, security and privacy concerns, and risks of overreliance. Organizational institutionalization is common but uneven, emphasizing tool access more than training, governance, and responsible-use practices. Respondents generally expect GenAI to transform rather than replace SE roles, although concerns remain regarding workforce changes and evolving skill requirements. Overall, the findings indicate that GenAI is becoming an integral part of industrial SE practice, delivering perceived value while introducing technical, organizational, and socio-technical challenges. The study highlights the need for systematic, sustainable, and responsible approaches to GenAI integration in SE.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Generative AI adoption in software engineering practice: An international survey",
+  "url": "https://arxiv.org/abs/2512.23327"
+}

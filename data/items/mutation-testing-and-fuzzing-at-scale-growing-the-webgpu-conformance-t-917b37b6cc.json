@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-11T01:32:07.211999Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "mutation-testing-and-fuzzing-at-scale-growing-the-webgpu-conformance-t-917b37b6cc",
+  "maturity": "unknown",
+  "published_at": "2026-12-10T05:00:00Z",
+  "source_id": "arxiv_cs_se",
+  "summary": "arXiv:2612.14035v1 Announce Type: new Abstract: We investigate combining fuzzing and mutation testing to find and fill gaps in production end-to-end (E2E) test suites. Such suites test a system through its external interface, so one suite can test any implementation of an open standard, but must also exercise behaviour several layers below it; maintainers need an automated way to find where they do not. We study WebGPU, a JavaScript API for in-browser GPU computing, aiming to strengthen the shader tests of the WebGPU Conformance Test Suite (CTS), which every WebGPU implementation is expected to pass. We inject synthetic faults into the shader compiler of the open-source Mesa graphics stack, which is shared by Mesa's software renderer and its drivers for a range of GPUs. Running every shader test against every mutant would take hundreds of machine years, so we record which tests reach each mutant and check survival only for mutants reached by few tests, identifying potential weaknesses: mutants reached by no test, or surviving every test that reaches them. We then run WGSLsmith, a fuzzer whose shaders have behaviour fixed by the WebGPU Shading Language standard, with and without each such mutant. A shader that kills a mutant is reduced to a small test whose oracle is determined by the standard rather than any particular implementation, making it fit for the CTS. Prior work has combined random test generation and mutation testing to produce unit tests that characterise a codebase's current behaviour, but the E2E setting raises distinct challenges: shared resources obscure which test reaches each mutant, and mutants lie several layers below the interface at which tests are written. To our knowledge, ours is the first work to use this combination to generate E2E conformance tests, and the first to apply mutation testing to a GPU conformance suite. We discuss our experience contributing a first batch of tests to the CTS.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Mutation Testing and Fuzzing at Scale: Growing the WebGPU Conformance Test Suite",
+  "url": "https://arxiv.org/abs/2612.14035"
+}

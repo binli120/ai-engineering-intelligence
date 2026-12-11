@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-11T01:32:07.211999Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "probefuse-probing-guided-fusion-of-functional-modules-from-code-pre-tr-86f7cf5f06",
+  "maturity": "unknown",
+  "published_at": "2026-12-10T05:00:00Z",
+  "source_id": "arxiv_cs_se",
+  "summary": "arXiv:2612.14450v1 Announce Type: new Abstract: Recent exploratory studies have found that using only part layers can achieve performance comparable to the complete model and different layers of code PTMs capture distinct types of code knowledge, e.g., syntactic and structural information, which triggers our thinking: Is it possible to achieve comparable performance simply by retaining these layers containing the information and recombining them? Therefore, we first conduct a preliminary study to analyze the impact of fusing multiple functional modules from code PTMs on code classification tasks. The result shows that code PTMs can outperform their full model by retaining only lexical, syntactic, and structural modules and fusing functional modules from different code PTMs has the potential to combine the advantages of different PTMs, improving the performance while reducing hardware resource consumption during actual deployment. However, we also found that different module combinations lead to different performance. Therefore, a new challenge is how to find and fuse the most beneficial code modules from multiple code PTMs. In order to address this issue, we further propose ProbeFuse, a probingguided fusion framework of functional modules from code PTMs for classification tasks. ProbeFuse first uses probing technology to detect each layer of code PTMs and divide them into sets of lexical modules, syntactic modules, and structural modules. Then, ProbeFuse uses genetic algorithm (GA) to search and fuse a suitable number of complementary code functional modules from the candidate sets to form a new PTM and apply it to downstream classification tasks. We conduct experiments for effectiveness using six different code PTMs on two different SE classification tasks and the results show that ProbeFuse can achieve better performance than all the original full PTMs with higher efficiency and fewer hardware resources.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "ProbeFuse: Probing-Guided Fusion of Functional Modules from Code Pre-Trained Models for Classification Tasks",
+  "url": "https://arxiv.org/abs/2612.14450"
+}

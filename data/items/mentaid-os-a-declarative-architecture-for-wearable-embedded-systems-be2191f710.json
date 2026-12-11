@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-11T01:32:07.211999Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "mentaid-os-a-declarative-architecture-for-wearable-embedded-systems-be2191f710",
+  "maturity": "unknown",
+  "published_at": "2026-12-10T05:00:00Z",
+  "source_id": "arxiv_cs_se",
+  "summary": "arXiv:2612.14534v1 Announce Type: cross Abstract: Wearable health research needs devices that combine sensing, stimulation, storage and wireless links, but rewriting the firmware that ties them together for each experiment repeatedly consumes researchers' resources. Declaring the experiment, instead of programming it, solves this problem. Here we report Mentaid OS, an embedded framework in which a researcher declares an experiment in three files: one for the device and its data, one for the phone interface and one for the timeline. The build checks the files against each other and against the board, then generates Zephyr firmware that runs the experiment on the device without a host. In bench tests on an nRF5340 wearable, nine faulty configurations were rejected before compilation. The framework used 48 kB more flash and 46 kB more RAM than a hand-written equivalent, and adding an optical pulse sensor then took 56 configuration lines, 13 kB of flash and no C code. A schedule combining electrodermal and optical sensing, impedance sweeps, iontophoresis into a test load and phone control completed 42 of 42 actions. Such a framework lets researchers put their resources into new experiments instead of firmware.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Mentaid OS: a declarative architecture for wearable embedded systems",
+  "url": "https://arxiv.org/abs/2612.14534"
+}

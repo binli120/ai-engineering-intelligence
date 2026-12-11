@@ -1,11 +1,11 @@
 {
   "category": "rag",
-  "collected_at": "2026-12-09T23:26:10.524771Z",
+  "collected_at": "2026-12-11T01:32:07.211999Z",
   "engineering_impact": 95,
   "evidence_quality": 90,
   "id": "file-search-openai-api-5736f1b9c6",
   "maturity": "stable",
-  "published_at": "2026-12-09T23:06:04Z",
+  "published_at": "2026-12-11T01:18:58Z",
   "source_id": "openai_file_search_docs",
   "summary": "Allow models to search your files for relevant information before generating a response.",
   "tags": [

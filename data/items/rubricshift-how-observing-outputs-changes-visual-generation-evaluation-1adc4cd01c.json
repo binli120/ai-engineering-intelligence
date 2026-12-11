@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-11T01:32:07.211999Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "rubricshift-how-observing-outputs-changes-visual-generation-evaluation-1adc4cd01c",
+  "maturity": "unknown",
+  "published_at": "2026-12-10T05:00:00Z",
+  "source_id": "arxiv_cs_ai",
+  "summary": "arXiv:2612.14003v1 Announce Type: new Abstract: Generation instructions describe what an image or video should depict, but often leave implicit how faithfully, consistently, or plausibly that content should be rendered. Rubrics constructed from instructions and source media may therefore overlook important visual failures, even when every specified criterion is correctly evaluated. Inspecting generated outputs can reveal missing requirements, but may also introduce criteria tailored to the observed generations. We introduce RubricShift, a paired human study examining how output exposure changes evaluation requirements and whether the discovered criteria improve visual generation evaluation. Across 259 tasks spanning five image and video generation settings, annotators first construct output-blind rubrics and then add criteria after inspecting outputs from three generators, yielding 860 additions and 23,034 criterion--output judgments. We identify a substantial specification--discovery gap: 69% of additions check previously unspecified properties, and 80.6% of their detected failures are unmatched by corresponding output-blind failures. These additions change the top-scoring output set in 20% of tasks, primarily by resolving ties.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "RubricShift: How Observing Outputs Changes Visual Generation Evaluation",
+  "url": "https://arxiv.org/abs/2612.14003"
+}

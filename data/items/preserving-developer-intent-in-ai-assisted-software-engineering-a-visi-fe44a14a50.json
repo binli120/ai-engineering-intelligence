@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-11T01:32:07.211999Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "preserving-developer-intent-in-ai-assisted-software-engineering-a-visi-fe44a14a50",
+  "maturity": "unknown",
+  "published_at": "2026-12-10T05:00:00Z",
+  "source_id": "arxiv_cs_se",
+  "summary": "arXiv:2612.14807v1 Announce Type: new Abstract: AI coding agents are changing what developers produce: instead of code, developers increasingly express intent, i.e., goals, requirements, constraints, and trade-offs that agents turn into software. Intent thus becomes the system specification, the source of oracles for judging the work of agents, the memory of why the system is as it is, and the basis for accountability. Yet it is still handled as a prompt that is lost when the session ends or, at best, as free text against which nothing is checked. Incidents in which agents destroyed production data despite a rule in their context show the cost of this intent debt. Prompt and context engineering improve how intent is phrased and persisted. However, what happens to intent after it has been expressed? We propose intent engineering, a discipline that treats intent as a first-class, versioned artifact against which the plans, code, and actions of AI agents are continuously verified and validated, under the governance of its owners. We motivate the necessity for such a discipline through a real incident and a critical analysis of the state of the art. Then, we characterize it through the intent artifact and five principles that organize its lifecycle. Finally, we derive a roadmap of seven research challenges, each framed by one open question.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap",
+  "url": "https://arxiv.org/abs/2612.14807"
+}
