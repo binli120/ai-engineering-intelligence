@@ -1,11 +1,11 @@
 {
   "category": "platform",
-  "collected_at": "2026-12-13T00:06:25.656670Z",
+  "collected_at": "2026-12-15T05:03:43.574475Z",
   "engineering_impact": 100,
   "evidence_quality": 90,
   "id": "openai-api-platform-documentation-a9a5562e8c",
   "maturity": "stable",
-  "published_at": "2026-12-12T22:03:59Z",
+  "published_at": "2026-12-15T02:46:47Z",
   "source_id": "openai_platform_docs",
   "summary": "Explore guides, API docs, and examples for the OpenAI API.",
   "tags": [
