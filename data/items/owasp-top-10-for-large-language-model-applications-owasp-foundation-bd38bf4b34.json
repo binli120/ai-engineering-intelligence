@@ -1,6 +1,6 @@
 {
   "category": "security",
-  "collected_at": "2026-12-15T05:03:43.574475Z",
+  "collected_at": "2026-12-16T18:56:15.916706Z",
   "engineering_impact": 95,
   "evidence_quality": 90,
   "id": "owasp-top-10-for-large-language-model-applications-owasp-foundation-bd38bf4b34",
