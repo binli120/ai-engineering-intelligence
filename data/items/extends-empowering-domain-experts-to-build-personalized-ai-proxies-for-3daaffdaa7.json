@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-16T03:43:24.868369Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "extends-empowering-domain-experts-to-build-personalized-ai-proxies-for-3daaffdaa7",
+  "maturity": "unknown",
+  "published_at": "2026-12-15T05:00:00Z",
+  "source_id": "arxiv_cs_ai",
+  "summary": "arXiv:2612.19399v1 Announce Type: new Abstract: Patients increasingly rely on AI for health management, yet generic systems may lack clinical accountability and risk eroding patient-provider trust. We introduce AI expert proxies, clinician-authored agents that reflect an individual clinician's practice philosophies, communication styles, and professional values. Through a survey (N=48) and interviews (N=6) with dietitians, we derived design requirements for proxy authoring and auditing and embodied them in ExTENDS, an AI-powered interactive system supporting non-technical domain experts in proxy creation and evaluation. Dietitians (N=12 system evaluation) preferred ExTENDS's structured scaffolding in authoring AI proxies and found ExTENDS-authored proxies better reflected clinicians' voice and clinical scope and inspired greater deployment confidence than a chat-based baseline. Separately (N=8 double-blind proxy evaluation), ExTENDS-authored proxies were rated higher in scope appropriateness, empathy, and deployment confidence than an unprompted LLM. This work contributes to human-AI collaboration in healthcare by demonstrating how clinician-authored proxies can preserve clinician characteristics while extending asynchronous, personalized care.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+  "url": "https://arxiv.org/abs/2612.19399"
+}

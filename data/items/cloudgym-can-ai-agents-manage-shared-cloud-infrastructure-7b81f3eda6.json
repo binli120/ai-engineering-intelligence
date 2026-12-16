@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-16T03:43:24.868369Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "cloudgym-can-ai-agents-manage-shared-cloud-infrastructure-7b81f3eda6",
+  "maturity": "unknown",
+  "published_at": "2026-12-15T05:00:00Z",
+  "source_id": "arxiv_cs_ai",
+  "summary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isolated execution, leaving coordination in shared environments insufficiently tested. We present CloudGym, a benchmark for evaluating cloud management agents in live, shared cloud infrastructure, with 102 cases spanning 19 AWS services and 65 resource types. Each case introduces controlled concurrent participants whose actions create incompatible requirements, ambiguous targets, or temporary execution conflicts. Semantic oracles use initial and final cloud states and the record of activated participants to check whether outcomes satisfy the task intent under a specified resolution policy. To support reliable evaluation, an automated pipeline generates these cases from existing management tasks and certifies their behavior through execution against AWS. Our evaluation shows that frontier agents perform poorly on CloudGym, with the top-performing model, Opus 5.5, achieving an overall pass rate of 34.3% compared with 97.1% in isolated execution. This gap highlights coordination as a major obstacle to agentic cloud management. We open-source the CloudGym dataset and evaluation framework on Github to enable future research.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+  "url": "https://arxiv.org/abs/2612.19067"
+}
