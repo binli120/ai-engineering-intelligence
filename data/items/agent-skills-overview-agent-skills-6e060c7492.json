@@ -1,11 +1,11 @@
 {
   "category": "ai_coding",
-  "collected_at": "2026-12-16T18:56:15.916706Z",
+  "collected_at": "2026-12-18T14:59:46.983256Z",
   "engineering_impact": 95,
   "evidence_quality": 90,
   "id": "agent-skills-overview-agent-skills-6e060c7492",
   "maturity": "stable",
-  "published_at": "2026-12-15T23:19:43Z",
+  "published_at": "2026-12-18T06:15:28Z",
   "source_id": "agent_skills_standard",
   "summary": "Current snapshot of Agent Skills Standard.",
   "tags": [
