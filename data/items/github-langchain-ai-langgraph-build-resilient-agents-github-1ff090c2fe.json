@@ -1,6 +1,6 @@
 {
   "category": "agent_framework",
-  "collected_at": "2026-12-18T14:59:46.983256Z",
+  "collected_at": "2026-12-20T14:32:00.579345Z",
   "engineering_impact": 95,
   "evidence_quality": 90,
   "id": "github-langchain-ai-langgraph-build-resilient-agents-github-1ff090c2fe",

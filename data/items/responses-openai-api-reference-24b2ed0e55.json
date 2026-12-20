@@ -1,11 +1,11 @@
 {
   "category": "platform",
-  "collected_at": "2026-12-18T14:59:46.983256Z",
+  "collected_at": "2026-12-20T14:32:00.579345Z",
   "engineering_impact": 100,
   "evidence_quality": 90,
   "id": "responses-openai-api-reference-24b2ed0e55",
   "maturity": "stable",
-  "published_at": "2026-12-18T08:04:08Z",
+  "published_at": "2026-12-20T07:01:54Z",
   "source_id": "openai_responses_api_docs",
   "summary": "Current snapshot of OpenAI Responses API Documentation.",
   "tags": [

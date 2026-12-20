@@ -1,11 +1,11 @@
 {
   "category": "mcp",
-  "collected_at": "2026-12-18T14:59:46.983256Z",
+  "collected_at": "2026-12-20T14:32:00.579345Z",
   "engineering_impact": 100,
   "evidence_quality": 90,
   "id": "specification-model-context-protocol-9909fc50e8",
   "maturity": "stable",
-  "published_at": "2026-12-18T05:40:16Z",
+  "published_at": "2026-12-19T19:19:20Z",
   "source_id": "mcp_spec",
   "summary": "Current snapshot of Model Context Protocol Specification.",
   "tags": [
