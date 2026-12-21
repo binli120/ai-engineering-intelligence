@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-21T17:54:15.782618Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "verify-before-you-sign-benchmark-sensitivity-and-tool-output-deference-02fc53fc2e",
+  "maturity": "unknown",
+  "published_at": "2026-12-21T05:00:00Z",
+  "source_id": "arxiv_cs_ai",
+  "summary": "arXiv:2612.29821v1 Announce Type: new Abstract: A financial agent can produce a plausible portfolio and still be unsafe to sign. We audit two distinct failure modes on 16 synthetic household-allocation tasks: sensitivity to the evaluator's portfolio benchmark and deference to provided tool-like output. Relative to a declared one-year CRRA surplus benchmark, gpt-5.6-luna has a mean certainty-equivalent gap of 88 basis points of assets, but a two-by-two moment grid moves the dollar gap from $917 to $1,872. The foreign obligation is not the main source of that gap: an optimizer fit at zero remittance loses only $35 when scored at the high remittance. The benchmark-independent stress test is more operational. gpt-5.6-luna copies a fitted portfolio and also copies 14 of 16 planted portfolios that violate the printed cash floor; claude-sonnet-5.5 copies 9 of 16 fitted portfolios but 0 of 16 planted ones. The results motivate a sign-off rule for financial agents: report benchmark sensitivity explicitly, but enforce hard portfolio constraints outside the language model before any allocation is eligible for approval.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+  "url": "https://arxiv.org/abs/2612.29821"
+}

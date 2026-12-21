@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2026-12-21T17:54:15.782618Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "duogate-action-and-context-control-for-reliable-language-agents-cb6a725340",
+  "maturity": "unknown",
+  "published_at": "2026-12-21T05:00:00Z",
+  "source_id": "arxiv_cs_ai",
+  "summary": "arXiv:2612.29806v1 Announce Type: new Abstract: LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires deciding when an interaction warrants learning and which lessons to retain. We introduce DuoGate, a framework that connects action control with selective context adaptation through execution feedback. Its action branch checks selected proposals against available evidence, directs recovery toward detected gaps, and preserves correction feedback for learning. Its context branch uses outcomes and execution signals to select learning updates. For these updates, a reflection and curation workflow derives candidate guidance from the interaction and correction reasons. Separate admission checks screen this guidance before it enters a playbook for later prompts, so an intervention need not become a retained lesson. We evaluate DuoGate on AppWorld, $\\tau^2$-Bench, and Terminal-Bench 2, finding higher mean completion than the adaptive context baseline across all three benchmarks. With MiniMax M2.7, DuoGate raises AppWorld task completion from the baseline's 60.7% to 69.2% and scenario completion from 41.7% to 54.2%. These results demonstrate the complementary benefits of action control and context adaptation, highlighting correction feedback as an effective signal for learning from execution.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+  "url": "https://arxiv.org/abs/2612.29806"
+}

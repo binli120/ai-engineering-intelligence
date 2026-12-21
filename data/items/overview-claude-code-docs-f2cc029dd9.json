@@ -1,11 +1,11 @@
 {
   "category": "ai_coding",
-  "collected_at": "2026-12-20T14:32:00.579345Z",
+  "collected_at": "2026-12-21T17:54:15.782618Z",
   "engineering_impact": 95,
   "evidence_quality": 90,
   "id": "overview-claude-code-docs-f2cc029dd9",
   "maturity": "stable",
-  "published_at": "2026-12-19T19:30:12Z",
+  "published_at": "2026-12-21T16:47:55Z",
   "source_id": "claude_code_docs",
   "summary": "Current snapshot of Claude Code Documentation.",
   "tags": [

@@ -1,11 +1,11 @@
 {
   "category": "evaluation",
-  "collected_at": "2026-12-20T14:32:00.579345Z",
+  "collected_at": "2026-12-21T17:54:15.782618Z",
   "engineering_impact": 95,
   "evidence_quality": 90,
   "id": "migrate-from-openai-evals-6e4a8fb18f",
   "maturity": "stable",
-  "published_at": "2026-12-20T06:50:02Z",
+  "published_at": "2026-12-21T17:43:29Z",
   "source_id": "openai_evals_docs",
   "summary": "Move evaluation workflows from the retired OpenAI Evals API and dashboard to Promptfoo.",
   "tags": [
