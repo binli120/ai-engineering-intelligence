@@ -1,11 +1,11 @@
 {
   "category": "ai_coding",
-  "collected_at": "2026-12-23T15:47:06.636177Z",
+  "collected_at": "2026-12-25T15:42:44.705556Z",
   "engineering_impact": 90,
   "evidence_quality": 90,
   "id": "extend-claude-with-skills-claude-code-docs-c2e414e1e3",
   "maturity": "stable",
-  "published_at": "2026-12-23T13:24:56Z",
+  "published_at": "2026-12-24T20:34:33Z",
   "source_id": "claude_code_skills_docs",
   "summary": "Current snapshot of Claude Code Skills Documentation.",
   "tags": [
