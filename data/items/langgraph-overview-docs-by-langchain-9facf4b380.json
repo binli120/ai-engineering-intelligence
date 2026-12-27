@@ -1,11 +1,11 @@
 {
   "category": "agent_framework",
-  "collected_at": "2026-12-25T15:42:44.705556Z",
+  "collected_at": "2026-12-27T15:19:43.436338Z",
   "engineering_impact": 100,
   "evidence_quality": 90,
   "id": "langgraph-overview-docs-by-langchain-9facf4b380",
   "maturity": "stable",
-  "published_at": "2026-12-25T11:01:21Z",
+  "published_at": "2026-12-27T10:12:28Z",
   "source_id": "langgraph_docs",
   "summary": "Current snapshot of LangGraph Documentation.",
   "tags": [
