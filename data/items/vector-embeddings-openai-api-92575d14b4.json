@@ -1,11 +1,11 @@
 {
   "category": "rag",
-  "collected_at": "2026-12-28T18:59:30.997415Z",
+  "collected_at": "2026-12-30T16:45:15.493332Z",
   "engineering_impact": 95,
   "evidence_quality": 90,
   "id": "vector-embeddings-openai-api-92575d14b4",
   "maturity": "stable",
-  "published_at": "2026-12-28T18:48:43Z",
+  "published_at": "2026-12-30T16:45:17Z",
   "source_id": "openai_embeddings_docs",
   "summary": "Learn how to turn text into numbers, unlocking use cases like search, clustering, and more with OpenAI API embeddings.",
   "tags": [
