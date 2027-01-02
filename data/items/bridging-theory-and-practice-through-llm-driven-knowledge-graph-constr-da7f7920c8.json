@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2027-01-02T15:18:45.106893Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "bridging-theory-and-practice-through-llm-driven-knowledge-graph-constr-da7f7920c8",
+  "maturity": "unknown",
+  "published_at": "2027-01-02T05:00:00Z",
+  "source_id": "arxiv_cs_ai",
+  "summary": "arXiv:2612.49363v1 Announce Type: new Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs (KGs). Using marketing as a testbed, AlignKG combines ontology-guided extraction, relation canonicalization, entity alignment, knowledge graph completion, and importance-weighted expert validation. Expert assessment of the evaluated ontology hierarchy yields 94.7% correctness. Ontology-guided filtering improves triple precision by 4.0-6.8 percentage points across three baselines, while AlignKG achieves 63.7% precision, outperforming the strongest ontology-filtered baseline by 3.9 percentage points. In bidirectional cross-source correspondence recovery, DistMult achieves Hits@10 of 57.2% and 48.9% for practice-to-theory and theory-to-practice retrieval, respectively, on the validation split. Expert assessment of scholarly and practitioner triples reveals discrepancies between automated and human judgments, highlighting the importance of domain-specific validation. These findings demonstrate the value of shared semantic constraints for knowledge integration while highlighting the need for independent validation of newly inferred cross-source relations.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+  "url": "https://arxiv.org/abs/2612.49363"
+}

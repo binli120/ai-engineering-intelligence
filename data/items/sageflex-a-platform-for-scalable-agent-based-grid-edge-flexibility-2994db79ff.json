@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2027-01-02T15:18:45.106893Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "sageflex-a-platform-for-scalable-agent-based-grid-edge-flexibility-2994db79ff",
+  "maturity": "unknown",
+  "published_at": "2027-01-02T05:00:00Z",
+  "source_id": "arxiv_cs_ai",
+  "summary": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online execution, but offline training and development require repeated simulation, and existing learning platforms do not support grid-edge coordination at the million device scale. We present SAGEflex, an accelerator-agnostic platform built on open-source JAX with four key features. 1) Its extendable structure spans sites, distribution and transmission networks. 2) Jointly compiling simulation and learning increases GPU throughput by up to 14.2x. With 3,000 agents, SAGEflex achieves 626.3-818.9x the throughput of EPyMARL with 100 persistent CPU workers. 3) On one workstation GPU, sparse AC power flow is 116x faster than Numba-accelerated pandapower on a 70,000-bus transmission network and 142x faster than OpenDSS on an 853,503-node distribution network. At batch size 100, geometric mean speedups over NVIDIA cuDSS are 1.55x and 1.26x for transmission and distribution, respectively. 4) Sparse implicit differentiation of AC power flow, which supports more efficient learning while adding only 15.6% and 48.9% to the respective forward solve times on the two largest networks. Using four GH200 GPUs, SAGEflex trained 1,020,000 agents without parameter sharing for 614,400 environment steps in 1.82 hours on a 1,024,206-node network (comparable in scale to the UK electricity grid down to the lowest secondary substation level).",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+  "url": "https://arxiv.org/abs/2612.49421"
+}

@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2027-01-02T15:18:45.106893Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "rigorous-knowledge-and-efficient-queries-for-trustworthy-ai-proceeding-178284878a",
+  "maturity": "unknown",
+  "published_at": "2027-01-02T05:00:00Z",
+  "source_id": "arxiv_cs_ai",
+  "summary": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focus of this workshop is Rigorous Knowledge and Efficient Queries for Trustworthy AI, with invited talks by Carla Gomes, Fritz Henglein, Anil Nerode, and Moshe Vardi.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+  "url": "https://arxiv.org/abs/2612.49312"
+}

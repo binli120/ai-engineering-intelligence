@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2027-01-02T15:18:45.106893Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "how-faithful-is-environment-generation-shared-drift-in-llm-built-bench-79885aeff3",
+  "maturity": "unknown",
+  "published_at": "2027-01-02T05:00:00Z",
+  "source_id": "arxiv_cs_ai",
+  "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, which lets us measure fidelity without human labels. Eight models from six vendors build 14 environments of six kinds, from tool-use apps to hardware design and formal mathematics, and their builds judge 13,409 held-out answers. Builders drift together: the eight count as about one and a half independent ones, so no majority vote beats the best builder alone. Used once, a generated environment rarely has a significant effect on how solvers score, but when solvers refine against its verdicts, some builds lead them away from the reference while reporting success. Information from the reference lowers drift, and which kind helps depends on what is built: a verifier gains most, on average, from being told how to judge, and a whole environment also gains from seeing how the tools behave. A generated environment's own verdicts and other builders' votes thus miss drift that the reference reveals.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+  "url": "https://arxiv.org/abs/2612.49496"
+}

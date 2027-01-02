@@ -1,0 +1,17 @@
+{
+  "category": "research",
+  "collected_at": "2027-01-02T15:18:45.106893Z",
+  "engineering_impact": 60,
+  "evidence_quality": 90,
+  "id": "discovering-covert-group-conditional-behavior-in-llms-887a050a8a",
+  "maturity": "unknown",
+  "published_at": "2027-01-02T05:00:00Z",
+  "source_id": "arxiv_cs_ai",
+  "summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLMs propose candidate user groups that may be affected, generate synthetic probing prompts, formulate hypotheses about behavioral differences, and score responses of the target LLM. We then identify the most differentiating behaviors and the most differently treated user groups. We evaluate our pipeline on currently published model organisms of hidden behavior, including AuditBench. Our pipeline detects the hidden group-conditional behavior and identifies the affected user group in 17 of 28 audits (AUC 0.72-0.77) but it also yields too many false positives for fully automated detection. Our work shows how helper LLMs can be used to automate the discovery of hidden behavior that targets specific user groups.",
+  "tags": [
+    "research",
+    "rss"
+  ],
+  "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+  "url": "https://arxiv.org/abs/2612.49353"
+}
